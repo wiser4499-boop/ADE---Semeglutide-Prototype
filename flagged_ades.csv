@@ -1,0 +1,101 @@
+reaction,report_count,match_score,status,direct_hit,partial_hit
+nausea,943,30,🚩 MISSING,False,False
+vomiting,835,30,🚩 MISSING,False,False
+diarrhoea,589,30,🚩 MISSING,False,False
+off label use,426,30,🚩 MISSING,False,False
+fatigue,396,30,🚩 MISSING,False,False
+dyspnoea,382,30,🚩 MISSING,False,False
+weight decreased,379,30,🚩 MISSING,False,False
+drug ineffective,374,30,🚩 MISSING,False,False
+dizziness,328,30,🚩 MISSING,False,False
+headache,305,30,🚩 MISSING,False,False
+malaise,278,30,🚩 MISSING,False,False
+acute kidney injury,268,30,🚩 MISSING,False,False
+abdominal pain,262,30,🚩 MISSING,False,False
+constipation,249,30,🚩 MISSING,False,False
+weight increased,245,30,🚩 MISSING,False,False
+pain,237,30,🚩 MISSING,False,False
+cough,225,30,🚩 MISSING,False,False
+decreased appetite,221,30,🚩 MISSING,False,False
+fall,220,30,🚩 MISSING,False,False
+drug interaction,215,30,🚩 MISSING,False,False
+arthralgia,207,30,🚩 MISSING,False,False
+inappropriate schedule of product administration,197,30,🚩 MISSING,False,False
+asthenia,189,30,🚩 MISSING,False,False
+anxiety,183,30,🚩 MISSING,False,False
+condition aggravated,181,30,🚩 MISSING,False,False
+counterfeit product administered,177,30,🚩 MISSING,False,False
+asthma,176,30,🚩 MISSING,False,False
+depression,170,30,🚩 MISSING,False,False
+hypoglycaemia,165,30,🚩 MISSING,False,False
+blood glucose increased,164,30,🚩 MISSING,False,False
+nasopharyngitis,163,30,🚩 MISSING,False,False
+pain in extremity,159,30,🚩 MISSING,False,False
+pancreatitis,158,30,🚩 MISSING,False,False
+pyrexia,156,30,🚩 MISSING,False,False
+dehydration,155,30,🚩 MISSING,False,False
+abdominal pain upper,153,30,🚩 MISSING,False,False
+illness,152,30,🚩 MISSING,False,False
+nasal congestion,151,30,🚩 MISSING,False,False
+back pain,150,30,🚩 MISSING,False,False
+hypotension,150,30,🚩 MISSING,False,False
+chest pain,143,30,🚩 MISSING,False,False
+blood pressure increased,142,30,🚩 MISSING,False,False
+covid19,141,30,🚩 MISSING,False,False
+lactic acidosis,136,30,🚩 MISSING,False,False
+productive cough,134,30,🚩 MISSING,False,False
+insomnia,131,30,🚩 MISSING,False,False
+hypertension,129,30,🚩 MISSING,False,False
+myalgia,129,30,🚩 MISSING,False,False
+suspected counterfeit product,128,30,🚩 MISSING,False,False
+wheezing,128,30,🚩 MISSING,False,False
+product dose omission issue,125,30,🚩 MISSING,False,False
+cholelithiasis,118,30,🚩 MISSING,False,False
+oropharyngeal pain,118,30,🚩 MISSING,False,False
+urinary tract infection,117,30,🚩 MISSING,False,False
+pruritus,115,30,🚩 MISSING,False,False
+influenza,112,30,🚩 MISSING,False,False
+stress,112,30,🚩 MISSING,False,False
+loss of personal independence in daily activities,111,30,🚩 MISSING,False,False
+product use in unapproved indication,111,30,🚩 MISSING,False,False
+diabetic ketoacidosis,109,30,🚩 MISSING,False,False
+muscle spasms,109,30,🚩 MISSING,False,False
+euglycaemic diabetic ketoacidosis,107,30,🚩 MISSING,False,False
+lower respiratory tract infection,107,30,🚩 MISSING,False,False
+hyperhidrosis,103,30,🚩 MISSING,False,False
+urticaria,102,30,🚩 MISSING,False,False
+muscular weakness,101,30,🚩 MISSING,False,False
+diabetes mellitus,100,30,🚩 MISSING,False,False
+sleep disorder due to a general medical condition,100,30,🚩 MISSING,False,False
+rash,98,30,🚩 MISSING,False,False
+rhinorrhoea,98,30,🚩 MISSING,False,False
+syncope,98,30,🚩 MISSING,False,False
+gastrointestinal disorder,97,30,🚩 MISSING,False,False
+pneumonia,96,30,🚩 MISSING,False,False
+abdominal distension,95,30,🚩 MISSING,False,False
+heart rate increased,95,30,🚩 MISSING,False,False
+loss of consciousness,95,30,🚩 MISSING,False,False
+sleep disorder,94,30,🚩 MISSING,False,False
+chills,91,30,🚩 MISSING,False,False
+impaired gastric emptying,91,30,🚩 MISSING,False,False
+incorrect dose administered,91,30,🚩 MISSING,False,False
+therapeutic product effect incomplete,91,30,🚩 MISSING,False,False
+blood creatinine increased,90,30,🚩 MISSING,False,False
+glycosylated haemoglobin increased,89,30,🚩 MISSING,False,False
+abdominal discomfort,88,30,🚩 MISSING,False,False
+gastrooesophageal reflux disease,87,30,🚩 MISSING,False,False
+chest discomfort,85,30,🚩 MISSING,False,False
+cholecystitis acute,85,30,🚩 MISSING,False,False
+feeling abnormal,85,30,🚩 MISSING,False,False
+depressed mood,84,30,🚩 MISSING,False,False
+intentional product use issue,84,30,🚩 MISSING,False,False
+toxicity to various agents,83,30,🚩 MISSING,False,False
+dyspepsia,82,30,🚩 MISSING,False,False
+oxygen saturation decreased,82,30,🚩 MISSING,False,False
+pancreatitis acute,82,30,🚩 MISSING,False,False
+tachycardia,80,30,🚩 MISSING,False,False
+anaphylactic reaction,79,70,✅ covered,False,True
+gait disturbance,78,30,🚩 MISSING,False,False
+suicidal ideation,78,30,🚩 MISSING,False,False
+hyperglycaemia,77,30,🚩 MISSING,False,False
+type 2 diabetes mellitus,77,30,🚩 MISSING,False,False

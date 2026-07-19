@@ -1,0 +1,101 @@
+reaction,report_count,match_score,status,manual_verdict
+nausea,943,50.0,🚩 MISSING,✅ confirmed covered
+vomiting,835,37.5,🚩 MISSING,✅ confirmed covered
+diarrhoea,589,44.44444444444444,🚩 MISSING,✅ confirmed covered
+off label use,426,40.0,🚩 MISSING,✅ confirmed covered
+fatigue,396,42.85714285714286,🚩 MISSING,✅ confirmed covered
+dyspnoea,382,40.0,🚩 MISSING,🚨 confirmed missing
+weight decreased,379,50.0,🚩 MISSING,✅ confirmed covered
+drug ineffective,374,50.0,🚩 MISSING,✅ confirmed covered
+dizziness,328,40.0,🚩 MISSING,✅ confirmed covered
+headache,305,50.0,🚩 MISSING,✅ confirmed covered
+malaise,278,42.85714285714286,🚩 MISSING,🚨 confirmed missing
+acute kidney injury,268,36.8421052631579,🚩 MISSING,🚨 confirmed missing
+abdominal pain,262,42.85714285714286,🚩 MISSING,✅ confirmed covered
+constipation,249,50.0,🚩 MISSING,✅ confirmed covered
+weight increased,245,37.5,🚩 MISSING,🚨 confirmed missing
+pain,237,50.0,🚩 MISSING,⚠️ unreviewed
+cough,225,40.0,🚩 MISSING,⚠️ unreviewed
+decreased appetite,221,56.25,🚩 MISSING,⚠️ unreviewed
+fall,220,50.0,🚩 MISSING,⚠️ unreviewed
+drug interaction,215,62.5,🚩 MISSING,⚠️ unreviewed
+arthralgia,207,40.0,🚩 MISSING,⚠️ unreviewed
+inappropriate schedule of product administration,197,34.375,🚩 MISSING,⚠️ unreviewed
+asthenia,189,40.0,🚩 MISSING,⚠️ unreviewed
+anxiety,183,42.85714285714286,🚩 MISSING,⚠️ unreviewed
+condition aggravated,181,44.99999999999999,🚩 MISSING,⚠️ unreviewed
+counterfeit product administered,177,40.81632653061224,🚩 MISSING,⚠️ unreviewed
+asthma,176,66.66666666666667,🚩 MISSING,⚠️ unreviewed
+depression,170,60.0,🚩 MISSING,⚠️ unreviewed
+hypoglycaemia,165,38.46153846153846,🚩 MISSING,⚠️ unreviewed
+blood glucose increased,164,41.17647058823529,🚩 MISSING,⚠️ unreviewed
+nasopharyngitis,163,34.48275862068966,🚩 MISSING,⚠️ unreviewed
+pain in extremity,159,41.17647058823529,🚩 MISSING,⚠️ unreviewed
+pancreatitis,158,50.0,🚩 MISSING,⚠️ unreviewed
+pyrexia,156,42.85714285714286,🚩 MISSING,⚠️ unreviewed
+dehydration,155,63.63636363636363,🚩 MISSING,⚠️ unreviewed
+abdominal pain upper,153,44.99999999999999,🚩 MISSING,⚠️ unreviewed
+illness,152,57.14285714285714,🚩 MISSING,⚠️ unreviewed
+nasal congestion,151,50.0,🚩 MISSING,⚠️ unreviewed
+back pain,150,44.44444444444444,🚩 MISSING,⚠️ unreviewed
+hypotension,150,36.36363636363637,🚩 MISSING,⚠️ unreviewed
+chest pain,143,50.0,🚩 MISSING,⚠️ unreviewed
+blood pressure increased,142,45.71428571428572,🚩 MISSING,⚠️ unreviewed
+covid19,141,42.85714285714286,🚩 MISSING,⚠️ unreviewed
+lactic acidosis,136,46.66666666666666,🚩 MISSING,⚠️ unreviewed
+productive cough,134,38.70967741935484,🚩 MISSING,⚠️ unreviewed
+insomnia,131,37.5,🚩 MISSING,⚠️ unreviewed
+hypertension,129,50.0,🚩 MISSING,⚠️ unreviewed
+myalgia,129,42.85714285714286,🚩 MISSING,⚠️ unreviewed
+suspected counterfeit product,128,38.095238095238095,🚩 MISSING,⚠️ unreviewed
+wheezing,128,37.5,🚩 MISSING,⚠️ unreviewed
+product dose omission issue,125,40.74074074074075,🚩 MISSING,⚠️ unreviewed
+cholelithiasis,118,42.85714285714286,🚩 MISSING,⚠️ unreviewed
+oropharyngeal pain,118,41.17647058823529,🚩 MISSING,⚠️ unreviewed
+urinary tract infection,117,51.28205128205128,🚩 MISSING,⚠️ unreviewed
+pruritus,115,28.57142857142857,🚩 MISSING,⚠️ unreviewed
+influenza,112,44.44444444444444,🚩 MISSING,⚠️ unreviewed
+stress,112,50.0,🚩 MISSING,⚠️ unreviewed
+loss of personal independence in daily activities,111,33.684210526315795,🚩 MISSING,⚠️ unreviewed
+product use in unapproved indication,111,42.30769230769232,🚩 MISSING,⚠️ unreviewed
+diabetic ketoacidosis,109,47.36842105263158,🚩 MISSING,⚠️ unreviewed
+muscle spasms,109,38.46153846153846,🚩 MISSING,⚠️ unreviewed
+euglycaemic diabetic ketoacidosis,107,40.0,🚩 MISSING,⚠️ unreviewed
+lower respiratory tract infection,107,44.89795918367348,🚩 MISSING,⚠️ unreviewed
+hyperhidrosis,103,38.46153846153846,🚩 MISSING,⚠️ unreviewed
+urticaria,102,33.333333333333336,🚩 MISSING,⚠️ unreviewed
+muscular weakness,101,41.17647058823529,🚩 MISSING,⚠️ unreviewed
+diabetes mellitus,100,41.17647058823529,🚩 MISSING,⚠️ unreviewed
+sleep disorder due to a general medical condition,100,40.0,🚩 MISSING,⚠️ unreviewed
+rash,98,50.0,🚩 MISSING,⚠️ unreviewed
+rhinorrhoea,98,45.45454545454546,🚩 MISSING,⚠️ unreviewed
+syncope,98,42.85714285714286,🚩 MISSING,⚠️ unreviewed
+gastrointestinal disorder,97,43.99999999999999,🚩 MISSING,⚠️ unreviewed
+pneumonia,96,44.44444444444444,🚩 MISSING,⚠️ unreviewed
+abdominal distension,95,40.0,🚩 MISSING,⚠️ unreviewed
+heart rate increased,95,50.0,🚩 MISSING,⚠️ unreviewed
+loss of consciousness,95,36.8421052631579,🚩 MISSING,⚠️ unreviewed
+sleep disorder,94,42.85714285714286,🚩 MISSING,⚠️ unreviewed
+chills,91,66.66666666666667,🚩 MISSING,⚠️ unreviewed
+impaired gastric emptying,91,48.0,🚩 MISSING,⚠️ unreviewed
+incorrect dose administered,91,44.44444444444444,🚩 MISSING,⚠️ unreviewed
+therapeutic product effect incomplete,91,38.46153846153846,🚩 MISSING,⚠️ unreviewed
+blood creatinine increased,90,42.30769230769232,🚩 MISSING,⚠️ unreviewed
+glycosylated haemoglobin increased,89,36.92307692307693,🚩 MISSING,⚠️ unreviewed
+abdominal discomfort,88,40.0,🚩 MISSING,⚠️ unreviewed
+gastrooesophageal reflux disease,87,37.5,🚩 MISSING,⚠️ unreviewed
+chest discomfort,85,43.75,🚩 MISSING,⚠️ unreviewed
+cholecystitis acute,85,37.5,🚩 MISSING,⚠️ unreviewed
+feeling abnormal,85,43.75,🚩 MISSING,⚠️ unreviewed
+depressed mood,84,54.54545454545454,🚩 MISSING,⚠️ unreviewed
+intentional product use issue,84,34.48275862068966,🚩 MISSING,⚠️ unreviewed
+toxicity to various agents,83,40.81632653061224,🚩 MISSING,⚠️ unreviewed
+dyspepsia,82,40.0,🚩 MISSING,⚠️ unreviewed
+oxygen saturation decreased,82,44.44444444444444,🚩 MISSING,⚠️ unreviewed
+pancreatitis acute,82,45.16129032258065,🚩 MISSING,⚠️ unreviewed
+tachycardia,80,36.36363636363637,🚩 MISSING,⚠️ unreviewed
+anaphylactic reaction,79,54.054054054054056,🚩 MISSING,⚠️ unreviewed
+gait disturbance,78,43.75,🚩 MISSING,⚠️ unreviewed
+suicidal ideation,78,48.48484848484848,🚩 MISSING,⚠️ unreviewed
+hyperglycaemia,77,32.0,🚩 MISSING,⚠️ unreviewed
+type 2 diabetes mellitus,77,37.5,🚩 MISSING,⚠️ unreviewed
